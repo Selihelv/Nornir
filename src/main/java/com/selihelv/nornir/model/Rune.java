@@ -31,9 +31,11 @@ public class Rune {
     private String translation;
 
 
+    @Column(length = 1000)
     private String uprightMeaning;
 
 
+    @Column(length = 1000)
     private String reversedMeaning;
 
 

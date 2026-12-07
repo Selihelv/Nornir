@@ -1,0 +1,368 @@
+[
+  {
+    "name": "Fehu",
+    "symbol": "ᚠ",
+    "aett": "FREYR",
+    "translation": "riqueza",
+    "uprightMeaning": "Época de prosperidad y abundancia. Se abren nuevos inicios que pueden traerte éxito.",
+    "reversedMeaning": "Riesgo de pérdidas y de que la prosperidad llegue a su fin. Cuida lo que has conseguido.",
+    "reversible": true,
+    "keywords": [
+      "riqueza",
+      "éxito",
+      "abundancia",
+      "nuevos inicios"
+    ]
+  },
+  {
+    "name": "Uruz",
+    "symbol": "ᚢ",
+    "aett": "FREYR",
+    "translation": "buey",
+    "uprightMeaning": "Tienes la fuerza y la resistencia necesarias. Sigue adelante con determinación para alcanzar tu meta.",
+    "reversedMeaning": "Tu energía se está dispersando y lo que haces no te acerca a tu meta. Quizá necesites cambiar de rumbo.",
+    "reversible": true,
+    "keywords": [
+      "fuerza",
+      "resistencia",
+      "determinación"
+    ]
+  },
+  {
+    "name": "Thurisaz",
+    "symbol": "ᚦ",
+    "aett": "FREYR",
+    "translation": "martillo / gigante",
+    "uprightMeaning": "Atraviesas un conflicto o una adversidad que pone a prueba tu fortaleza. Es un proceso de purificación.",
+    "reversedMeaning": "Sensación de impotencia, peligro o traición. Tus emociones están influyendo en tu situación.",
+    "reversible": true,
+    "keywords": [
+      "conflicto",
+      "adversidad",
+      "fortaleza",
+      "purificación"
+    ]
+  },
+  {
+    "name": "Ansuz",
+    "symbol": "ᚨ",
+    "aett": "FREYR",
+    "translation": "mensaje",
+    "uprightMeaning": "Comunicación personal y mensajes importantes. Puede llegarte una revelación profunda.",
+    "reversedMeaning": "Malentendidos o engaños. Revisa tu forma de pensar y de comunicarte.",
+    "reversible": true,
+    "keywords": [
+      "comunicación",
+      "mensaje",
+      "revelación"
+    ]
+  },
+  {
+    "name": "Raidho",
+    "symbol": "ᚱ",
+    "aett": "FREYR",
+    "translation": "viaje",
+    "uprightMeaning": "Viajes físicos o espirituales. Recibirás ayuda para llegar a tu destino y se avecinan cambios.",
+    "reversedMeaning": "Te estás desviando del camino correcto. Ten cuidado con las decisiones precipitadas.",
+    "reversible": true,
+    "keywords": [
+      "viaje",
+      "camino",
+      "cambio"
+    ]
+  },
+  {
+    "name": "Kenaz",
+    "symbol": "ᚲ",
+    "aett": "FREYR",
+    "translation": "antorcha",
+    "uprightMeaning": "Claridad y sabiduría: una luz que te guía en tiempos difíciles. Buen momento para celebrar lo que has aprendido.",
+    "reversedMeaning": "Obstáculos e imprevistos. Puede llegar una etapa más oscura en la que tu motivación se resienta.",
+    "reversible": true,
+    "keywords": [
+      "claridad",
+      "sabiduría",
+      "fuerza",
+      "guía"
+    ]
+  },
+  {
+    "name": "Gebo",
+    "symbol": "ᚷ",
+    "aett": "FREYR",
+    "translation": "regalo",
+    "uprightMeaning": "Generosidad, bondad y talento. Señal de que las cosas van a mejorar.",
+    "reversedMeaning": null,
+    "reversible": false,
+    "keywords": [
+      "regalo",
+      "generosidad",
+      "bondad",
+      "talento"
+    ]
+  },
+  {
+    "name": "Wunjo",
+    "symbol": "ᚹ",
+    "aett": "FREYR",
+    "translation": "alegría",
+    "uprightMeaning": "Alegría, éxito y felicidad compartida. Si la alegría aún no está presente, está por llegar.",
+    "reversedMeaning": "Pérdida de alegría, problemas u obstáculos. Es una etapa de desánimo que conviene atravesar con calma.",
+    "reversible": true,
+    "keywords": [
+      "alegría",
+      "éxito",
+      "logro",
+      "felicidad compartida"
+    ]
+  },
+  {
+    "name": "Hagalaz",
+    "symbol": "ᚺ",
+    "aett": "HEIMDALL",
+    "translation": "granizo",
+    "uprightMeaning": "Tiempos difíciles. Tu progreso, personal o profesional, se ve obstaculizado.",
+    "reversedMeaning": null,
+    "reversible": false,
+    "keywords": [
+      "dificultades",
+      "obstáculos",
+      "interrupción"
+    ]
+  },
+  {
+    "name": "Nauthiz",
+    "symbol": "ᚾ",
+    "aett": "HEIMDALL",
+    "translation": "necesidad",
+    "uprightMeaning": "Etapa de escasez o desequilibrio. Cuida tus necesidades y tómate tiempo para pensar: los obstáculos pueden parecer duros, pero la experiencia te hará crecer.",
+    "reversedMeaning": null,
+    "reversible": false,
+    "keywords": [
+      "necesidad",
+      "reflexión",
+      "escasez",
+      "desequilibrio"
+    ]
+  },
+  {
+    "name": "Isa",
+    "symbol": "ᛁ",
+    "aett": "HEIMDALL",
+    "translation": "hielo",
+    "uprightMeaning": "Estancamiento y frustración: sientes que no puedes lograr tus metas. Es una invitación a la introspección.",
+    "reversedMeaning": null,
+    "reversible": false,
+    "keywords": [
+      "estancamiento",
+      "frustración",
+      "introspección"
+    ]
+  },
+  {
+    "name": "Jera",
+
+    "symbol": "ᛃ",
+    "aett": "HEIMDALL",
+    "translation": "cosecha",
+    "uprightMeaning": "Termina un ciclo duro y llega la recompensa a tu esfuerzo.",
+    "reversedMeaning": null,
+    "reversible": false,
+    "keywords": [
+      "cosecha",
+      "recompensa",
+      "fertilidad",
+      "ciclo"
+    ]
+  },
+  {
+    "name": "Eihwaz",
+    "symbol": "ᛇ",
+    "aett": "HEIMDALL",
+    "translation": "yggdrasil",
+    "uprightMeaning": "Una transformación profunda: algo termina para que algo nuevo nazca. Señal de madurez.",
+    "reversedMeaning": null,
+    "reversible": false,
+    "keywords": [
+      "cambio",
+      "renacimiento",
+      "madurez",
+      "transformación"
+    ]
+  },
+  {
+    "name": "Perthro",
+    "symbol": "ᛈ",
+    "aett": "HEIMDALL",
+    "translation": "misterio",
+    "uprightMeaning": "Suerte y destino. Hay misterios que no podrás conocer hasta que su propósito se revele.",
+    "reversedMeaning": "Unos secretos ocultos están a punto de salir a la luz.",
+    "reversible": true,
+    "keywords": [
+      "misterio",
+      "suerte",
+      "destino",
+      "lo oculto"
+    ]
+  },
+  {
+    "name": "Algiz",
+    "symbol": "ᛉ",
+    "aett": "HEIMDALL",
+    "translation": "alce",
+    "uprightMeaning": "Cuentas con protección. Despertar espiritual y resultados favorables.",
+    "reversedMeaning": "Te has desconectado de tu propia intuición; vuelve a escucharla.",
+    "reversible": true,
+    "keywords": [
+      "protección",
+      "despertar espiritual",
+      "resultados favorables"
+    ]
+  },
+  {
+    "name": "Sowilo",
+    "symbol": "ᛊ",
+    "aett": "HEIMDALL",
+    "translation": "sol",
+    "uprightMeaning": "Buenas noticias y triunfo. Tienes la fuerza necesaria para resolver conflictos.",
+    "reversedMeaning": null,
+    "reversible": false,
+    "keywords": [
+      "éxito",
+      "buenas noticias",
+      "triunfo",
+      "energía"
+    ]
+  },
+  {
+    "name": "Tiwaz",
+    "symbol": "ᛏ",
+    "aett": "TYR",
+    "translation": "dios Tyr",
+    "uprightMeaning": "Éxito, victoria y justicia. Un ciclo está por cerrarse y puede haber cambios positivos en una relación sentimental.",
+    "reversedMeaning": "Liderazgo ineficaz o debilidad física o mental. Cambia tus métodos para lograr tus metas.",
+    "reversible": true,
+    "keywords": [
+      "victoria",
+      "justicia",
+      "éxito",
+      "valentía"
+    ]
+  },
+  {
+    "name": "Berkano",
+    "symbol": "ᛒ",
+    "aett": "TYR",
+    "translation": "abedul",
+    "uprightMeaning": "Una de las runas más positivas: crecimiento, fecundidad y curación física y espiritual.",
+    "reversedMeaning": "Estancamiento o abandono. Necesitas hacer cambios para volver a crecer.",
+    "reversible": true,
+    "keywords": [
+      "crecimiento",
+      "fecundidad",
+      "maternidad",
+      "curación"
+    ]
+  },
+  {
+    "name": "Ehwaz",
+    "symbol": "ᛖ",
+    "aett": "TYR",
+    "translation": "caballo",
+    "uprightMeaning": "Vínculos profesionales o personales que te ayudan a avanzar. Transición y progreso en la vida.",
+    "reversedMeaning": "Desconfianza o ruptura en una relación estable.",
+    "reversible": true,
+    "keywords": [
+      "vínculo",
+      "transición",
+      "progreso"
+    ]
+  },
+  {
+    "name": "Mannaz",
+    "symbol": "ᛗ",
+    "aett": "TYR",
+    "translation": "humildad",
+    "uprightMeaning": "Te invita a fortalecer tus conexiones sociales y a observarte a ti mismo.",
+    "reversedMeaning": "Tensiones en tus relaciones; revisa cómo te comunicas con los demás.",
+    "reversible": true,
+    "keywords": [
+      "conexión social",
+      "autoobservación",
+      "humanidad"
+    ]
+  },
+  {
+    "name": "Laguz",
+    "symbol": "ᛚ",
+    "aett": "TYR",
+    "translation": "agua",
+    "uprightMeaning": "Cambios que piden adaptabilidad. Presta atención a tu instinto.",
+    "reversedMeaning": "Estancamiento. Es hora de salir de tu zona de confort.",
+    "reversible": true,
+    "keywords": [
+      "agua",
+      "cambio",
+      "adaptabilidad",
+      "intuición"
+    ]
+  },
+  {
+    "name": "Ingwaz",
+    "symbol": "ᛜ",
+    "aett": "TYR",
+    "translation": "fertilidad",
+    "uprightMeaning": "Tus proyectos profesionales o personales se están desarrollando. Ten paciencia, párate y reflexiona sobre el camino.",
+    "reversedMeaning": null,
+    "reversible": false,
+    "keywords": [
+      "paciencia",
+      "fertilidad",
+      "desarrollo",
+      "gestación"
+    ]
+  },
+  {
+    "name": "Dagaz",
+    "symbol": "ᛞ",
+    "aett": "TYR",
+    "translation": "día",
+    "uprightMeaning": "Renovación y nuevos inicios. Te invita a cambiar tu punto de vista sobre lo que ocurre.",
+    "reversedMeaning": null,
+    "reversible": false,
+    "keywords": [
+      "renovación",
+      "crecimiento",
+      "nuevos inicios"
+    ]
+  },
+  {
+    "name": "Othala",
+    "symbol": "ᛟ",
+    "aett": "TYR",
+    "translation": "herencia",
+    "uprightMeaning": "Lealtad, riqueza de valores y prosperidad. Llega el momento de reconciliarte con un miembro de tu familia.",
+    "reversedMeaning": "Problemas en tu vida personal o familiar.",
+    "reversible": true,
+    "keywords": [
+      "herencia",
+      "lealtad",
+      "valores",
+      "familia"
+    ]
+  },
+  {
+    "name": "Wyrd",
+    "symbol": null,
+    "aett": "NONE",
+    "translation": "posibilidades",
+    "uprightMeaning": "Simboliza el vacío absoluto donde habitan infinitas posibilidades. Protección y camino correcto, aunque todavía no lo comprendes del todo.",
+    "reversedMeaning": null,
+    "reversible": false,
+    "keywords": [
+      "destino",
+      "vacío",
+      "posibilidades"
+    ]
+  }
+]
