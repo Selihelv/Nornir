@@ -23,7 +23,10 @@ public class RunePositionMeaning {
     @Enumerated(EnumType.STRING)
     private PositionEnum position;
 
+    @Column(length = 1000)
     private String upright;
+
+    @Column(length = 1000)
     private String reversed;
 
 

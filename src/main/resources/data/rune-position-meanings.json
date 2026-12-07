@@ -1,0 +1,452 @@
+[
+  {
+    "rune": "Fehu",
+    "position": "PAST",
+    "upright": "Has construido una base de recursos o logros sobre la que apoyarte.",
+    "reversed": "Perdiste algo valioso, material o no, y aún notas su ausencia."
+  },
+  {
+    "rune": "Fehu",
+    "position": "PRESENT",
+    "upright": "Momento favorable para lo material y para empezar algo nuevo.",
+    "reversed": "Cuida tus recursos: hay riesgo de pérdidas o de gastar más de la cuenta."
+  },
+  {
+    "rune": "Fehu",
+    "position": "FUTURE",
+    "upright": "Se acerca una etapa de abundancia y nuevos comienzos.",
+    "reversed": "La prosperidad podría frenarse; prepárate y no lo arriesgues todo."
+  },
+  {
+    "rune": "Uruz",
+    "position": "PAST",
+    "upright": "Has superado retos gracias a tu fuerza y tu constancia.",
+    "reversed": "Te faltó fuerza o constancia en un momento importante."
+  },
+  {
+    "rune": "Uruz",
+    "position": "PRESENT",
+    "upright": "Es momento de actuar con determinación.",
+    "reversed": "Tu energía está dispersa; replantéate hacia dónde vas."
+  },
+  {
+    "rune": "Uruz",
+    "position": "FUTURE",
+    "upright": "Tendrás la energía necesaria para alcanzar tu meta.",
+    "reversed": "Si no cambias de rumbo, te costará alcanzar tu meta."
+  },
+  {
+    "rune": "Thurisaz",
+    "position": "PAST",
+    "upright": "Un conflicto pasado te ha hecho más fuerte.",
+    "reversed": "Una traición o un conflicto mal resuelto aún te pesa."
+  },
+  {
+    "rune": "Thurisaz",
+    "position": "PRESENT",
+    "upright": "Te enfrentas a un obstáculo; usa tu fortaleza con cabeza.",
+    "reversed": "Te sientes sin fuerzas ante la situación; no dejes que las emociones decidan por ti."
+  },
+  {
+    "rune": "Thurisaz",
+    "position": "FUTURE",
+    "upright": "Se avecina un desafío que te ayudará a dejar atrás lo que ya no te sirve.",
+    "reversed": "Se acerca un momento delicado; actúa con prudencia."
+  },
+  {
+    "rune": "Ansuz",
+    "position": "PAST",
+    "upright": "Un mensaje o consejo del pasado sigue siendo importante para ti.",
+    "reversed": "Un malentendido del pasado sigue afectando a una relación."
+  },
+  {
+    "rune": "Ansuz",
+    "position": "PRESENT",
+    "upright": "Escucha con atención: hay un mensaje para ti en lo que te rodea.",
+    "reversed": "Revisa lo que dices y lo que escuchas: puede haber confusión o engaño."
+  },
+  {
+    "rune": "Ansuz",
+    "position": "FUTURE",
+    "upright": "Recibirás una noticia o una revelación importante.",
+    "reversed": "Ten cuidado con promesas o mensajes poco claros."
+  },
+  {
+    "rune": "Raidho",
+    "position": "PAST",
+    "upright": "Un viaje o una etapa de cambio te ha traído hasta aquí.",
+    "reversed": "Tomaste un desvío que te alejó de tu camino."
+  },
+  {
+    "rune": "Raidho",
+    "position": "PRESENT",
+    "upright": "Estás en movimiento; confía en el camino que has elegido.",
+    "reversed": "Sientes que no avanzas o que vas en la dirección equivocada; párate a revisar el rumbo."
+  },
+  {
+    "rune": "Raidho",
+    "position": "FUTURE",
+    "upright": "Se acercan un viaje o un cambio de rumbo.",
+    "reversed": "Un viaje o un cambio podría complicarse; planifica bien."
+  },
+  {
+    "rune": "Kenaz",
+    "position": "PAST",
+    "upright": "Algo que aprendiste te dio la claridad que necesitabas.",
+    "reversed": "Pasaste por una etapa oscura en la que te costó ver con claridad."
+  },
+  {
+    "rune": "Kenaz",
+    "position": "PRESENT",
+    "upright": "Ves la situación con claridad; aprovéchalo para decidir.",
+    "reversed": "Te falta motivación o claridad; no tomes decisiones importantes a ciegas."
+  },
+  {
+    "rune": "Kenaz",
+    "position": "FUTURE",
+    "upright": "Llegará la claridad que buscas.",
+    "reversed": "Puede llegar una etapa de confusión; cuida tu motivación."
+  },
+  {
+    "rune": "Gebo",
+    "position": "PAST",
+    "upright": "Un regalo o un gesto generoso marcó tu camino.",
+    "reversed": null
+  },
+  {
+    "rune": "Gebo",
+    "position": "PRESENT",
+    "upright": "Momento de dar y recibir; valora lo que compartes con los demás.",
+    "reversed": null
+  },
+  {
+    "rune": "Gebo",
+    "position": "FUTURE",
+    "upright": "Las cosas van a mejorar; llega algo que se parece a un regalo.",
+    "reversed": null
+  },
+  {
+    "rune": "Wunjo",
+    "position": "PAST",
+    "upright": "Viviste una etapa feliz que todavía te da fuerza.",
+    "reversed": "Perdiste una alegría o una ilusión que te importaba."
+  },
+  {
+    "rune": "Wunjo",
+    "position": "PRESENT",
+    "upright": "Disfruta de lo que has logrado y compártelo.",
+    "reversed": "Atraviesas un momento de desánimo; busca pequeñas fuentes de alegría."
+  },
+  {
+    "rune": "Wunjo",
+    "position": "FUTURE",
+    "upright": "Se acerca un momento de alegría y de logro.",
+    "reversed": "Pueden llegar obstáculos que pongan a prueba tu buen ánimo."
+  },
+  {
+    "rune": "Hagalaz",
+    "position": "PAST",
+    "upright": "Una crisis del pasado aún influye en tu situación.",
+    "reversed": null
+  },
+  {
+    "rune": "Hagalaz",
+    "position": "PRESENT",
+    "upright": "Atraviesas un momento difícil que no depende del todo de ti.",
+    "reversed": null
+  },
+  {
+    "rune": "Hagalaz",
+    "position": "FUTURE",
+    "upright": "Pueden surgir obstáculos inesperados; prepárate.",
+    "reversed": null
+  },
+  {
+    "rune": "Nauthiz",
+    "position": "PAST",
+    "upright": "Una carencia del pasado te enseñó a valorar lo esencial.",
+    "reversed": null
+  },
+  {
+    "rune": "Nauthiz",
+    "position": "PRESENT",
+    "upright": "Atiende a lo que de verdad necesitas.",
+    "reversed": null
+  },
+  {
+    "rune": "Nauthiz",
+    "position": "FUTURE",
+    "upright": "Vendrán limitaciones que acabarán enriqueciendo tu desarrollo personal.",
+    "reversed": null
+  },
+  {
+    "rune": "Isa",
+    "position": "PAST",
+    "upright": "Nuevos comienzos en la vida.",
+    "reversed": null
+  },
+  {
+    "rune": "Isa",
+    "position": "PRESENT",
+    "upright": "Todo parece detenido; aprovecha para mirar hacia dentro.",
+    "reversed": null
+  },
+  {
+    "rune": "Isa",
+    "position": "FUTURE",
+    "upright": "Habrá retrasos; ten paciencia.",
+    "reversed": null
+  },
+  {
+    "rune": "Jera",
+    "position": "PAST",
+    "upright": "Ya recogiste los frutos de un esfuerzo anterior.",
+    "reversed": null
+  },
+  {
+    "rune": "Jera",
+    "position": "PRESENT",
+    "upright": "Es momento de recoger lo que has sembrado.",
+    "reversed": null
+  },
+  {
+    "rune": "Jera",
+    "position": "FUTURE",
+    "upright": "Tu esfuerzo dará frutos a su debido tiempo.",
+    "reversed": null
+  },
+  {
+    "rune": "Eihwaz",
+    "position": "PAST",
+    "upright": "Un gran cambio te hizo madurar.",
+    "reversed": null
+  },
+  {
+    "rune": "Eihwaz",
+    "position": "PRESENT",
+    "upright": "Estás en plena transformación; deja ir lo que ya terminó.",
+    "reversed": null
+  },
+  {
+    "rune": "Eihwaz",
+    "position": "FUTURE",
+    "upright": "Se acerca un cambio profundo que te hará renacer.",
+    "reversed": null
+  },
+  {
+    "rune": "Perthro",
+    "position": "PAST",
+    "upright": "Algo oculto de tu pasado sigue influyendo en ti.",
+    "reversed": "Un secreto del pasado está a punto de salir a la luz."
+  },
+  {
+    "rune": "Perthro",
+    "position": "PRESENT",
+    "upright": "No todo está a la vista; confía en el proceso.",
+    "reversed": "Lo oculto empieza a revelarse; prepárate para lo que descubras."
+  },
+  {
+    "rune": "Perthro",
+    "position": "FUTURE",
+    "upright": "El destino te reserva una sorpresa.",
+    "reversed": "Pronto conocerás algo que ahora se te escapa."
+  },
+  {
+    "rune": "Algiz",
+    "position": "PAST",
+    "upright": "Algo o alguien te protegió en el pasado.",
+    "reversed": "Ignoraste tu intuición y eso tuvo consecuencias."
+  },
+  {
+    "rune": "Algiz",
+    "position": "PRESENT",
+    "upright": "Cuentas con protección; confía en tu intuición.",
+    "reversed": "Te sientes desprotegido; vuelve a escuchar tu intuición."
+  },
+  {
+    "rune": "Algiz",
+    "position": "FUTURE",
+    "upright": "Los resultados serán favorables.",
+    "reversed": "No bajes la guardia; confía más en lo que sientes."
+  },
+  {
+    "rune": "Sowilo",
+    "position": "PAST",
+    "upright": "Has estado haciendo bien las cosas.",
+    "reversed": null
+  },
+  {
+    "rune": "Sowilo",
+    "position": "PRESENT",
+    "upright": "Tu energía está en su punto más alto; aprovéchala.",
+    "reversed": null
+  },
+  {
+    "rune": "Sowilo",
+    "position": "FUTURE",
+    "upright": "Llegan buenas noticias y éxito.",
+    "reversed": null
+  },
+  {
+    "rune": "Tiwaz",
+    "position": "PAST",
+    "upright": "Una decisión justa o valiente marcó tu camino.",
+    "reversed": "Una decisión injusta o una falta de liderazgo marcó tu camino."
+  },
+  {
+    "rune": "Tiwaz",
+    "position": "PRESENT",
+    "upright": "Actúa con valentía y sentido de la justicia.",
+    "reversed": "Te sientes débil o sin dirección; cambia tus métodos."
+  },
+  {
+    "rune": "Tiwaz",
+    "position": "FUTURE",
+    "upright": "Lograrás la victoria si mantienes el rumbo.",
+    "reversed": "Si sigues igual, te costará lograr tus metas."
+  },
+  {
+    "rune": "Berkano",
+    "position": "PAST",
+    "upright": "Una etapa de cuidado y crecimiento te ha formado.",
+    "reversed": "Una etapa de abandono o de falta de cuidado te dejó huella."
+  },
+  {
+    "rune": "Berkano",
+    "position": "PRESENT",
+    "upright": "Momento de cuidar lo que está naciendo y de cuidarte a ti.",
+    "reversed": "Algo está estancado; necesitas cambios para volver a crecer."
+  },
+  {
+    "rune": "Berkano",
+    "position": "FUTURE",
+    "upright": "Llega una etapa de crecimiento y renovación.",
+    "reversed": "Un proyecto podría frenarse si no lo cuidas."
+  },
+  {
+    "rune": "Ehwaz",
+    "position": "PAST",
+    "upright": "Una alianza del pasado te ayudó a avanzar.",
+    "reversed": "Una ruptura o una pérdida de confianza te marcó."
+  },
+  {
+    "rune": "Ehwaz",
+    "position": "PRESENT",
+    "upright": "Avanzas mejor acompañado; confía en tus vínculos.",
+    "reversed": "Hay desconfianza en una relación importante; habla claro."
+  },
+  {
+    "rune": "Ehwaz",
+    "position": "FUTURE",
+    "upright": "Se acerca una transición que te hará progresar.",
+    "reversed": "Una relación estable podría tambalearse; cuídala."
+  },
+  {
+    "rune": "Mannaz",
+    "position": "PAST",
+    "upright": "Tu relación de pareja pide atención; cuida ese vínculo.",
+    "reversed": "Unas tensiones con otras personas aún te afectan."
+  },
+  {
+    "rune": "Mannaz",
+    "position": "PRESENT",
+    "upright": "Mírate con honestidad y apóyate en los demás.",
+    "reversed": "Te cuesta conectar con los demás; revisa cómo te comunicas."
+  },
+  {
+    "rune": "Mannaz",
+    "position": "FUTURE",
+    "upright": "Tus relaciones con otras personas serán clave.",
+    "reversed": "Pueden surgir conflictos en tus relaciones; actúa con empatía."
+  },
+  {
+    "rune": "Laguz",
+    "position": "PAST",
+    "upright": "Supiste adaptarte a un cambio importante.",
+    "reversed": "Te quedaste en tu zona de confort cuando tocaba cambiar."
+  },
+  {
+    "rune": "Laguz",
+    "position": "PRESENT",
+    "upright": "Déjate llevar y escucha tu intuición.",
+    "reversed": "Te sientes estancado; es hora de salir de tu zona de confort."
+  },
+  {
+    "rune": "Laguz",
+    "position": "FUTURE",
+    "upright": "Llegan cambios; tu intuición te guiará.",
+    "reversed": "Si no te adaptas, el cambio te costará más."
+  },
+  {
+    "rune": "Ingwaz",
+    "position": "PAST",
+    "upright": "Lo que sembraste antes está madurando.",
+    "reversed": null
+  },
+  {
+    "rune": "Ingwaz",
+    "position": "PRESENT",
+    "upright": "Algo se está gestando; dale tiempo.",
+    "reversed": null
+  },
+  {
+    "rune": "Ingwaz",
+    "position": "FUTURE",
+    "upright": "Un proyecto llegará a buen término.",
+    "reversed": null
+  },
+  {
+    "rune": "Dagaz",
+    "position": "PAST",
+    "upright": "Un despertar o un cambio de perspectiva te transformó.",
+    "reversed": null
+  },
+  {
+    "rune": "Dagaz",
+    "position": "PRESENT",
+    "upright": "Mira la situación con otros ojos: hay luz.",
+    "reversed": null
+  },
+  {
+    "rune": "Dagaz",
+    "position": "FUTURE",
+    "upright": "Amanece una etapa nueva y positiva.",
+    "reversed": null
+  },
+  {
+    "rune": "Othala",
+    "position": "PAST",
+    "upright": "Tus raíces y tu familia te han dado valores sólidos.",
+    "reversed": "Un problema familiar o personal sigue sin resolverse."
+  },
+  {
+    "rune": "Othala",
+    "position": "PRESENT",
+    "upright": "Apóyate en lo que es tuyo: tu hogar y tus valores.",
+    "reversed": "Hay tensiones en tu vida personal o familiar."
+  },
+  {
+    "rune": "Othala",
+    "position": "FUTURE",
+    "upright": "Llegará una reconciliación o un legado.",
+    "reversed": "Pueden surgir problemas en casa; cuida tus vínculos."
+  },
+  {
+    "rune": "Wyrd",
+    "position": "PAST",
+    "upright": "Algo de tu pasado te está reteniendo.",
+    "reversed": null
+  },
+  {
+    "rune": "Wyrd",
+    "position": "PRESENT",
+    "upright": "Algo misterioso u oculto te está reteniendo. Es momento de reflexión.",
+    "reversed": null
+  },
+  {
+    "rune": "Wyrd",
+    "position": "FUTURE",
+    "upright": "Todo está abierto; el resultado aún no está escrito.",
+    "reversed": null
+  }
+]
