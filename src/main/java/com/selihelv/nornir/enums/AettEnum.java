@@ -2,8 +2,8 @@ package com.selihelv.nornir.enums;
 
 public enum AettEnum {
 
-    Freyr,
-    Heimdall,
-    Tyr,
-    None
+    FREYR,
+    HEIMDALL,
+    TYR,
+    NONE
 }

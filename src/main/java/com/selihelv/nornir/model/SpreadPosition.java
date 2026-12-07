@@ -21,5 +21,7 @@ public class SpreadPosition {
     private SpreadType spreadType;
 
     private Integer positionOrder;
+
+    @Enumerated(EnumType.STRING)
     private PositionEnum position;
 }

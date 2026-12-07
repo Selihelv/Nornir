@@ -24,6 +24,6 @@ public class SpreadType {
     private String name;
     private Integer runeCount;
 
-    @OneToMany(cascade = CascadeType.ALL, fetch = FetchType.EAGER)
+    @OneToMany(mappedBy = "spreadType", cascade = CascadeType.ALL, fetch = FetchType.EAGER)
     private List<SpreadPosition> spreadPositions;
 }
