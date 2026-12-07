@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: nornir
+
+  # --- Conexión a MySQL ---
+  datasource:
+    url: jdbc:mysql://localhost:3306/nornir
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  # --- JPA / Hibernate ---
+  jpa:
+    hibernate:
+      ddl-auto: update        # crea/actualiza las tablas a partir de tus entidades
+    show-sql: true            # muestra las consultas SQL en consola (útil mientras desarrollas)
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: true
+
+server:
+  port: 8080

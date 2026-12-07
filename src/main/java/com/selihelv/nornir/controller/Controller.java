@@ -1,0 +1,13 @@
+package com.selihelv.nornir.controller;
+
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+@RestController
+public class Controller {
+
+    @GetMapping("/nornir/hello")
+    public String hello(){
+        return "Nornir is alive";
+    }
+}
